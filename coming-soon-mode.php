@@ -134,7 +134,7 @@ function csm_display_coming_soon_page() {
                 something new. Stay tuned!
             </p>
 
-            <div class="timer">
+            <div class="timer" id="csm-timer">
                 00:00:00
             </div>
 
@@ -161,6 +161,28 @@ function csm_display_coming_soon_page() {
 
         </main>
     </body>
+
+    <script>
+    let elapsedSeconds = 0;
+
+    const timerDisplay = document.getElementById("csm-timer");
+
+    function updateTimer() {
+        elapsedSeconds++;
+
+        const hours = Math.floor(elapsedSeconds / 3600);
+        const minutes = Math.floor((elapsedSeconds % 3600) / 60);
+        const seconds = elapsedSeconds % 60;
+
+        timerDisplay.textContent =
+            String(hours).padStart(2, "0") + ":" +
+            String(minutes).padStart(2, "0") + ":" +
+            String(seconds).padStart(2, "0");
+    }
+
+    setInterval(updateTimer, 1000);
+</script>
+
     </html>
     <?php
 
