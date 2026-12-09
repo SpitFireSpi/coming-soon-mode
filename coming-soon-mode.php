@@ -141,15 +141,12 @@ function csm_display_coming_soon_page() {
             <h2>Get notified when we're back!</h2>
 
             <form id="csm-notification-form">
-                <input
-                    type="email"
-                    placeholder="Enter your email address"
-                    aria-label="Email address"
-                    required
-                >
-
+                <input type="email" placeholder="Enter your email address"
+                    aria-label="Email address" required>
                 <button type="submit">Notify Me</button>
-            </form>
+</form>
+
+<p id="csm-form-message" aria-live="polite"></p>
 
             <a class="contact-button" href="mailto:hello@example.com">
                 Contact Us
@@ -181,6 +178,20 @@ function csm_display_coming_soon_page() {
     }
 
     setInterval(updateTimer, 1000);
+
+    // Handle the notification form.
+        const notificationForm = document.getElementById("csm-notification-form");
+        const formMessage = document.getElementById("csm-form-message");
+
+            notificationForm.addEventListener("submit", function(event) {
+                event.preventDefault();
+
+            formMessage.textContent =
+                "Thank you! We'll notify you when we're back.";
+
+    notificationForm.reset();
+});
+
 </script>
 
     </html>
