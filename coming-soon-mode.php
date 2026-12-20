@@ -3,7 +3,7 @@
 /**
  * Plugin Name: Coming Soon Mode
  * Description: A maintenance mode plugin that displays a Coming Soon message to site visitors.
- * Version: 0.2.0
+ * Version: 1.0.0
  * Author: Charlie Vazquez
  * Requires at least: 6.3
  */
@@ -18,7 +18,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 function csm_display_coming_soon_page() {
 
     // Allow administrators to access the normal website.
-    if ( is_admin() || current_user_can( 'manage_options' ) ) {
+    if ( is_admin() || is_user_logged_in() ) {
         return;
     }
 

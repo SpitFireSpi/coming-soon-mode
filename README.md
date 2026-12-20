@@ -1,88 +1,79 @@
 # Coming Soon Mode
 
-A WordPress maintenance mode plugin that displays a Coming Soon message to website visitors.
+A WordPress maintenance mode plugin that displays a Coming Soon page to website visitors while allowing logged-in admin users access to the regular website.
 
-**Type:** Plugin  
-**Author:** Charlie Vazquez  
-**Course:** COSW 240  
-**Version:** 0.1.0
+**Type:** WordPress Plugin
+**Author:** Charlie Vazquez
+**Course:** COSW 240
+**Version:** 1.0.0
 
 ## Overview
 
-Coming Soon Mode is a WordPress plugin that allows administrators to display a Coming Soon or maintenance message while their website is being developed or updated.
+Coming Soon Mode is a lightweight WordPress plugin designed for websites that are under construction or temporarily being updated. When activated, it displays a Coming Soon landing page to visitors.
 
-The goal is to give visitors a professional message explaining that the website is temporarily unavailable while administrators continue working behind the scenes.
+Logged-in admin WordPress users can continue working on the website normally.
 
-## Planned Features
+## Features
 
-- Coming Soon / Maintenance Mode toggle
-- Customizable background image and message
-- Notification signup for visitors
-- Contact Us button
-- Timer showing how long the site has been in maintenance mode
+- Coming Soon landing page for visitors.
+- Logged-in admin users can access the regular website.
+- Elapsed-time timer that tracks how long the page has been displayed.
+- Email notification form with a confirmation message.
+- Contact Us button.
+- Dark gradient background and responsive layout.
 
-## How It Will Work
+**Note:** The notification form currently displays a confirmation message but does not save or send email addresses. The Contact Us button uses a placeholder email address.
 
-### For Visitors
+## Installation
 
-Visitors will see a Coming Soon page with a background image, message, timer, notification signup, and Contact Us option.
+1. Download or clone the Coming Soon Mode repository from GitHub.
+2. Locate the `coming-soon-mode` plugin folder.
+3. Upload the folder to your WordPress installation under `wp-content/plugins/`.
+4. Log in to your WordPress dashboard.
+5. Navigate to **Plugins → Installed Plugins**.
+6. Find **Coming Soon Mode** and click **Activate**.
 
-### Behind the Scenes
+## Usage
 
-Administrators will be able to enable or disable Coming Soon Mode through the WordPress dashboard.
+1. Activate Coming Soon Mode from the WordPress dashboard.
+2. Visitors will see the Coming Soon landing page.
+3. Logged-in admin WordPress users can access the regular website.
+4. Deactivate the plugin to turn off Coming Soon Mode.
 
-The plugin will use PHP for WordPress functionality, CSS for styling, and JavaScript for interactive features.
+The landing page includes an elapsed-time timer, an email notification form, and a Contact Us button.
 
-## Planned File Structure
+## Screenshot
 
-```text
-coming-soon-mode/
-├── .gitignore
-├── README.md
-└── coming-soon-mode.php
-```
+The following screenshot shows the Coming Soon Mode landing page working in WordPress.
 
-## Project Milestones
+![Coming Soon Mode Screenshot](screenshots/coming-soon-mode.png)
 
-- [x] Write the project plan in README.md
-- [ ] Research WordPress plugin development
-- [ ] Create the plugin code
-- [ ] Test the plugin
+## Author
 
-## Questions and Challenges
+**Charlie Vazquez**
 
-I will need to learn how to create a plugin settings page, enable and disable maintenance mode, and display a custom Coming Soon page to visitors.
+Website: [https://alexg275.sg-host.com/]
+
+## Project Status
+
+**Version 1.0.0 – Final Release**
+
+- [x] Coming Soon landing page.
+- [x] Logged-in admin user access.
+- [x] Elapsed-time timer.
+- [x] Notification form confirmation.
+- [x] Contact Us button.
+- [x] README documentation.
+- [x] Tested in WordPress.
+
+## Known Limitations
+
+- No plugin settings page.
+- Notification form does not store or send email addresses.
+- Contact Us button uses a placeholder email address.
+- Background image customization is not available.
 
 ## Resources
 
 - [WordPress Plugin Developer Handbook](https://developer.wordpress.org/plugins/)
 - [WordPress Plugin Basics](https://developer.wordpress.org/plugins/plugin-basics/)
-
-
-
-## Alpha Status
-
-### Working Features
-- [x] Coming Soon landing page displays to website visitors.
-- [x] WordPress administrators can access the normal website.
-- [x] Live elapsed-time timer.
-- [x] Email notification form displays a confirmation message.
-- [x] Contact Us button with placeholder email address.
-- [x] Responsive layout with dark gradient background.
-
-### Placeholder Features
-- [ ] Email addresses are not saved or sent.
-- [ ] Contact email still uses hello@example.com.
-- [ ] Background image customization is not implemented.
-- [ ] Timer currently tracks elapsed time rather than counting down to a launch date.
-
-### Known Limitations
-- The plugin does not yet include a settings page.
-- Notification functionality is currently a visual demonstration only.
-
-### Alpha Testing
-- [x] Plugin activates successfully in WordPress.
-- [x] Coming Soon page displays correctly.
-- [x] Timer works.
-- [x] Notification form displays confirmation.
-- [x] Plugin tested on a second WordPress installation.
